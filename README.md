@@ -2,8 +2,8 @@
 **Тема:** Динамическое программирование и анализ сложности алгоритмов  
 **Платформа:** LeetCode  
 
-Автор: *ФИО*  
-Группа: *Группа*  
+Автор: *Ачмиз Юрий Муратович*  
+Группа: *ИС-1*  
 
 ---
 
@@ -23,7 +23,7 @@
 4. **121. Best Time to Buy and Sell Stock**  
 5. **122. Best Time to Buy and Sell Stock II**  
 
-Код решений находится в каталоге `src/`, скриншоты успешных посылок — в `screenshots/`.
+Скриншоты — в `screenshots/`.
 
 ---
 
@@ -145,6 +145,7 @@ class Solution:
 - Время: `O(n)`  
 - Память: `O(n)` под результирующую строку
 
+```python
 from typing import List
 
 class Solution:
@@ -153,7 +154,7 @@ class Solution:
         for k in range(1, rowIndex):
             row[k] = row[k - 1] * (rowIndex - k + 1) // k
         return row
-
+```
 
 ---
 
